@@ -15,4 +15,5 @@
 ---
 
 ## 📷 사이트 사진
+<img width="1919" height="848" alt="image" src="https://github.com/user-attachments/assets/e6ed2d95-3c3a-4cba-bd1e-4dfd3898b8a6" />
 
